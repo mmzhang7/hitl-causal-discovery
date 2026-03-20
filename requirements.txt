@@ -1,0 +1,6 @@
+google-genai
+python-dotenv
+pgmpy
+pandas
+numpy
+openai
